@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Results / generated outputs (tracked via git if desired)
+results/*.png
+results/*.pkl
+# Uncomment to also ignore CSVs:
+# results/*.csv
+
+# Data — do not commit patient data to version control
+data/MTBLS5364.csv
+data/*.csv
+data/*.xlsx
+data/*.mzML
+data/*.raw
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+*.swp
+*.swo
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
